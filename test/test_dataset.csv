@@ -1,0 +1,21 @@
+src_port,dst_port,protocol,packet_length,payload,label
+44321,53,UDP,35,"A? example.org",0
+55010,80,TCP,55,"GET /index.html",0
+60900,443,TCP,70,"POST /login user=admin",0
+22100,161,UDP,48,"walk ifDescr",0
+33001,22,TCP,60,"SSH-2.0 probe",0
+55055,443,TCP,40,"ClientHello",0
+60500,123,UDP,30,"NTP time sync",0
+50001,25,TCP,45,"MAIL FROM:<user@test.com>",0
+48000,110,TCP,52,"USER johndoe",0
+32000,143,TCP,60,"FETCH inbox",0
+50222,53,UDP,45,"malware cnc ping",1
+44044,8080,TCP,110,"exploit /admin?cmd=id",1
+29001,443,TCP,120,"ddos flood sequence",1
+52010,69,UDP,30,"RRQ secret.bin",1
+60001,25,TCP,95,"SMTP overflow attempt",1
+55000,21,TCP,80,"USER anonymous; rm -rf /",1
+51005,53,UDP,40,"attack spoof query",1
+34000,80,TCP,150,"POST /upload FILE=virus.exe",1
+36000,22,TCP,100,"bruteforce attempt password root",1
+47000,0,ICMP,60,"ICMP test packet",0
